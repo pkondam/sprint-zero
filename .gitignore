@@ -31,14 +31,7 @@ supabase/.temp/
 # Generated run artifacts
 # These are produced per user run and should not be committed from the root
 # of the repo. The exception is examples/mini-twenty/, which IS committed.
-/server/
-/client/
-/docs/scope.md
-/docs/reference-brief.md
-/docs/prd.md
-/docs/decisions.md
-/docs/user-stories.md
-/docs/api-contract.md
+# (Tracked in this fork: the Stridely build in server/, client/ and its specs in docs/.)
 
 # Logs
 logs/
@@ -89,3 +82,14 @@ presenter/node_modules/
 examples/**/node_modules/
 examples/**/*.db
 !examples/ghost-lite/.sprint-zero/
+
+# SQLite database files (local data layer)
+*.db
+*.db-shm
+*.db-wal
+
+# Playwright MCP snapshots and console logs
+.playwright-mcp/
+
+# Local secrets kept out of git
+module3openapikey
